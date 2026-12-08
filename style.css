@@ -1,0 +1,91 @@
+table{
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+.col_number{width: 12%;}
+.col_text{width: 35%;}
+.col_chkbox{width: 10%}
+
+th{
+    background-color: #0786B5;
+    color: #fff;
+}
+td,th{
+    border:1px solid #ddd;
+    padding: 8px
+}
+.col_number{
+ text-align: center;
+}
+#table_container{
+   width: 70%; 
+   margin:auto;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#container_summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    height: 25px;
+    background-color: #eee;
+}
+
+#container_summary p {
+    margin: 0;
+    text-align: center;
+}
+#p1 {
+    text-align: center;
+    transform: translateX(-90px);
+}
+#form_container {
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.form_group {
+    display: inline-block;
+}
+
+.form_label {
+    font-size: 15px;
+    margin-right: 3px;
+}
+
+.form_field {
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 4px;
+    border: 1px solid #555;
+}
+#container_btn {
+    text-align: right;       
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+.btn-add, .btn-del, .btn-consol {
+    color: #fff;
+    border: none;
+    padding: 6px 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn-add    { background-color: #00b300; }
+.btn-del    { background-color: red; }
+.btn-consol { background-color: #bf9000; }
+
+/* liens <a> qui ressemblent aux boutons et pages de formulaire */
+a.btn-add, a.btn-del, a.btn-consol, a.btn-blue, button.btn-blue {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 13.33px;
+    font-family: Arial, sans-serif;
+}
+.btn-blue { background-color: #0070c0; color: #fff; border: none; padding: 8px 18px; font-weight: bold; cursor: pointer; }
+.form_page { padding: 20px; border: 1px solid #ddd; }
+.form_page p { margin: 12px 0; }
+.json_box { word-wrap: break-word; padding: 10px 0; }
