@@ -1,10 +1,10 @@
 <?php
-session_start();   // pour récupérer $persons (slide 125)
+session_start();   // pour récupérer $persons créé dans index.php (slide 125)
 $persons = $_SESSION['persons'] ?? [];
 $lignes  = count($persons);   // (slide 65)
-$points  = array_sum(array_column($persons, 'points'));
+$points  = array_sum(array_column($persons, 'points'));   // fonctions natives (slide 129/130)
 
-// json_encode transforme les 3 variables en JSON (slide 131)
+// json_encode : les 3 variables dans un seul JSON (slide 131)
 $json = json_encode(["data" => $persons, "lignes" => $lignes, "points" => $points]);
 ?>
 <!DOCTYPE html>

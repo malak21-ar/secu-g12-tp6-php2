@@ -1,8 +1,8 @@
 <?php
-session_start(); // on ouvre la session pour garder $persons entre les pages (slide 125)
+session_start();   // on ouvre la session pour garder $persons entre les pages (slide 125)
 
-// tableau associatif $persons(slide 64)
-if (!isset($_SESSION['persons'])) {   // isset (slide 130) + condition if (slide 67)
+// tableau associatif $persons (slide 64)
+if (!isset($_SESSION['persons'])) {   // isset (slide 130) + condition (slide 67)
     $_SESSION['persons'] = [
         ["nom" => "nom1", "prenom" => "prenom1", "points" => 5],
         ["nom" => "nom2", "prenom" => "prenom2", "points" => 10],
@@ -11,8 +11,8 @@ if (!isset($_SESSION['persons'])) {   // isset (slide 130) + condition if (slide
 }
 $persons = $_SESSION['persons'];   // affectation (slide 60)
 
-$lignes = count($persons);   // count : nombre d'éléments du tableau (slide 65)
-$points = array_sum(array_column($persons, 'points'));   // fonctions natives (slide 129/130) 
+$lignes = count($persons);   // count : nombre de lignes (slide 65)
+$points = array_sum(array_column($persons, 'points'));   // fonctions natives (slide 129/130) : total des points
 ?>
 <!DOCTYPE html>
 <html>
@@ -31,7 +31,7 @@ $points = array_sum(array_column($persons, 'points'));   // fonctions natives (s
          <th class="col_chkbox">Select</th>
        </tr>
        <?php
-       // foreach (slide 69/70/71)
+       // foreach : on parcourt $persons, une ligne <tr> par personne (slide 69/70/71)
        // php mélangé avec le html (slide 27)
        foreach ($persons as $i => $p) { ?>
        <tr class="row">
